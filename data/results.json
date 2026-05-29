@@ -1,0 +1,2217 @@
+{
+  "meta": {
+    "measured_at": "2026-05-29T07:36:55.102980+00:00",
+    "es_version": "9.4.2",
+    "raw_size_per_source_bytes": {
+      "firewall": 10486256,
+      "service": 10485886,
+      "metric": 10485797
+    },
+    "total_targets": 123,
+    "detailed": false
+  },
+  "records": [
+    {
+      "label": "baseline-firewall",
+      "datastream": "logs-baseline-firewall",
+      "source_type": "firewall",
+      "role": "baseline",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8647222,
+      "total_bytes": 8647222,
+      "compression_ratio": 0.8246,
+      "backing_indices": [
+        ".ds-logs-baseline-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "baseline-metric",
+      "datastream": "logs-baseline-metric",
+      "source_type": "metric",
+      "role": "baseline",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 25804791,
+      "total_bytes": 25804791,
+      "compression_ratio": 2.4609,
+      "backing_indices": [
+        ".ds-logs-baseline-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "baseline-service",
+      "datastream": "logs-baseline-service",
+      "source_type": "service",
+      "role": "baseline",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12930560,
+      "total_bytes": 12930560,
+      "compression_ratio": 1.2331,
+      "backing_indices": [
+        ".ds-logs-baseline-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.oap-firewall",
+      "datastream": "logs-logsdb.str.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 15845202,
+      "total_bytes": 15845202,
+      "compression_ratio": 1.511,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.oap-metric",
+      "datastream": "logs-logsdb.str.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 38347532,
+      "total_bytes": 38347532,
+      "compression_ratio": 3.6571,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.oap-service",
+      "datastream": "logs-logsdb.str.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 21773800,
+      "total_bytes": 21773800,
+      "compression_ratio": 2.0765,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.oo-firewall",
+      "datastream": "logs-logsdb.str.lz4.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8591457,
+      "total_bytes": 8591457,
+      "compression_ratio": 0.8193,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.oo-metric",
+      "datastream": "logs-logsdb.str.lz4.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 25013144,
+      "total_bytes": 25013144,
+      "compression_ratio": 2.3854,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.oo-service",
+      "datastream": "logs-logsdb.str.lz4.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12831161,
+      "total_bytes": 12831161,
+      "compression_ratio": 1.2237,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.po-firewall",
+      "datastream": "logs-logsdb.str.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 6978312,
+      "total_bytes": 6978312,
+      "compression_ratio": 0.6655,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.po-metric",
+      "datastream": "logs-logsdb.str.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 18967564,
+      "total_bytes": 18967564,
+      "compression_ratio": 1.8089,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.lz4.po-service",
+      "datastream": "logs-logsdb.str.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 9839043,
+      "total_bytes": 9839043,
+      "compression_ratio": 0.9383,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.oap-firewall",
+      "datastream": "logs-logsdb.str.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 11799550,
+      "total_bytes": 11799550,
+      "compression_ratio": 1.1252,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.oap-metric",
+      "datastream": "logs-logsdb.str.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 29813016,
+      "total_bytes": 29813016,
+      "compression_ratio": 2.8432,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.oap-service",
+      "datastream": "logs-logsdb.str.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 16971749,
+      "total_bytes": 16971749,
+      "compression_ratio": 1.6185,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.oo-firewall",
+      "datastream": "logs-logsdb.str.zstd.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 7244335,
+      "total_bytes": 7244335,
+      "compression_ratio": 0.6908,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.oo-metric",
+      "datastream": "logs-logsdb.str.zstd.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 21010783,
+      "total_bytes": 21010783,
+      "compression_ratio": 2.0037,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.oo-service",
+      "datastream": "logs-logsdb.str.zstd.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 10925138,
+      "total_bytes": 10925138,
+      "compression_ratio": 1.0419,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.po-firewall",
+      "datastream": "logs-logsdb.str.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 5066510,
+      "total_bytes": 5066510,
+      "compression_ratio": 0.4832,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.po-metric",
+      "datastream": "logs-logsdb.str.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 13307756,
+      "total_bytes": 13307756,
+      "compression_ratio": 1.2691,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.str.zstd.po-service",
+      "datastream": "logs-logsdb.str.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 7347715,
+      "total_bytes": 7347715,
+      "compression_ratio": 0.7007,
+      "backing_indices": [
+        ".ds-logs-logsdb.str.zstd.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.oap-firewall",
+      "datastream": "logs-logsdb.syn.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8300205,
+      "total_bytes": 8300205,
+      "compression_ratio": 0.7915,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.oap-metric",
+      "datastream": "logs-logsdb.syn.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 21702848,
+      "total_bytes": 21702848,
+      "compression_ratio": 2.0697,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.oap-service",
+      "datastream": "logs-logsdb.syn.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12579092,
+      "total_bytes": 12579092,
+      "compression_ratio": 1.1996,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.oo-firewall",
+      "datastream": "logs-logsdb.syn.lz4.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 5494491,
+      "total_bytes": 5494491,
+      "compression_ratio": 0.524,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.oo-metric",
+      "datastream": "logs-logsdb.syn.lz4.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 16172939,
+      "total_bytes": 16172939,
+      "compression_ratio": 1.5424,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.oo-service",
+      "datastream": "logs-logsdb.syn.lz4.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 8369534,
+      "total_bytes": 8369534,
+      "compression_ratio": 0.7982,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.po-firewall",
+      "datastream": "logs-logsdb.syn.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 3058817,
+      "total_bytes": 3058817,
+      "compression_ratio": 0.2917,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.po-metric",
+      "datastream": "logs-logsdb.syn.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 8608593,
+      "total_bytes": 8608593,
+      "compression_ratio": 0.821,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.lz4.po-service",
+      "datastream": "logs-logsdb.syn.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 4637553,
+      "total_bytes": 4637553,
+      "compression_ratio": 0.4423,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.oap-firewall",
+      "datastream": "logs-logsdb.syn.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8241153,
+      "total_bytes": 8241153,
+      "compression_ratio": 0.7859,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.oap-metric",
+      "datastream": "logs-logsdb.syn.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 21057300,
+      "total_bytes": 21057300,
+      "compression_ratio": 2.0082,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.oap-service",
+      "datastream": "logs-logsdb.syn.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12464360,
+      "total_bytes": 12464360,
+      "compression_ratio": 1.1887,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.oo-firewall",
+      "datastream": "logs-logsdb.syn.zstd.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 5435439,
+      "total_bytes": 5435439,
+      "compression_ratio": 0.5183,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.oo-metric",
+      "datastream": "logs-logsdb.syn.zstd.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 15491679,
+      "total_bytes": 15491679,
+      "compression_ratio": 1.4774,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.oo-service",
+      "datastream": "logs-logsdb.syn.zstd.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 8260498,
+      "total_bytes": 8260498,
+      "compression_ratio": 0.7878,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.po-firewall",
+      "datastream": "logs-logsdb.syn.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 2999765,
+      "total_bytes": 2999765,
+      "compression_ratio": 0.2861,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.po-metric",
+      "datastream": "logs-logsdb.syn.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 7963045,
+      "total_bytes": 7963045,
+      "compression_ratio": 0.7594,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-logsdb.syn.zstd.po-service",
+      "datastream": "logs-logsdb.syn.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "logsdb",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 4522821,
+      "total_bytes": 4522821,
+      "compression_ratio": 0.4313,
+      "backing_indices": [
+        ".ds-logs-logsdb.syn.zstd.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.oap-firewall",
+      "datastream": "logs-standard.str.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 15924405,
+      "total_bytes": 15924405,
+      "compression_ratio": 1.5186,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.oap-metric",
+      "datastream": "logs-standard.str.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 40919993,
+      "total_bytes": 40919993,
+      "compression_ratio": 3.9024,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.oap-service",
+      "datastream": "logs-standard.str.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 22228202,
+      "total_bytes": 22228202,
+      "compression_ratio": 2.1198,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.oo-firewall",
+      "datastream": "logs-standard.str.lz4.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8647218,
+      "total_bytes": 8647218,
+      "compression_ratio": 0.8246,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.oo-metric",
+      "datastream": "logs-standard.str.lz4.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 25804786,
+      "total_bytes": 25804786,
+      "compression_ratio": 2.4609,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.oo-service",
+      "datastream": "logs-standard.str.lz4.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12930556,
+      "total_bytes": 12930556,
+      "compression_ratio": 1.2331,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.po-firewall",
+      "datastream": "logs-standard.str.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 7065835,
+      "total_bytes": 7065835,
+      "compression_ratio": 0.6738,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.po-metric",
+      "datastream": "logs-standard.str.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 20393623,
+      "total_bytes": 20393623,
+      "compression_ratio": 1.9449,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.lz4.po-service",
+      "datastream": "logs-standard.str.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 10107984,
+      "total_bytes": 10107984,
+      "compression_ratio": 0.964,
+      "backing_indices": [
+        ".ds-logs-standard.str.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.oap-firewall",
+      "datastream": "logs-standard.str.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 11880141,
+      "total_bytes": 11880141,
+      "compression_ratio": 1.1329,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.oap-metric",
+      "datastream": "logs-standard.str.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 31483394,
+      "total_bytes": 31483394,
+      "compression_ratio": 3.0025,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.oap-service",
+      "datastream": "logs-standard.str.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 17201274,
+      "total_bytes": 17201274,
+      "compression_ratio": 1.6404,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.oo-firewall",
+      "datastream": "logs-standard.str.zstd.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 7303493,
+      "total_bytes": 7303493,
+      "compression_ratio": 0.6965,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.oo-metric",
+      "datastream": "logs-standard.str.zstd.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 21801118,
+      "total_bytes": 21801118,
+      "compression_ratio": 2.0791,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.oo-service",
+      "datastream": "logs-standard.str.zstd.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 11023726,
+      "total_bytes": 11023726,
+      "compression_ratio": 1.0513,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.po-firewall",
+      "datastream": "logs-standard.str.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 5150745,
+      "total_bytes": 5150745,
+      "compression_ratio": 0.4912,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.po-metric",
+      "datastream": "logs-standard.str.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 14056252,
+      "total_bytes": 14056252,
+      "compression_ratio": 1.3405,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.str.zstd.po-service",
+      "datastream": "logs-standard.str.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 7507700,
+      "total_bytes": 7507700,
+      "compression_ratio": 0.716,
+      "backing_indices": [
+        ".ds-logs-standard.str.zstd.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.oap-firewall",
+      "datastream": "logs-standard.syn.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8384017,
+      "total_bytes": 8384017,
+      "compression_ratio": 0.7995,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.oap-metric",
+      "datastream": "logs-standard.syn.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 22330806,
+      "total_bytes": 22330806,
+      "compression_ratio": 2.1296,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.oap-service",
+      "datastream": "logs-standard.syn.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12642162,
+      "total_bytes": 12642162,
+      "compression_ratio": 1.2056,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.oo-firewall",
+      "datastream": "logs-standard.syn.lz4.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 5552329,
+      "total_bytes": 5552329,
+      "compression_ratio": 0.5295,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.oo-metric",
+      "datastream": "logs-standard.syn.lz4.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 16952587,
+      "total_bytes": 16952587,
+      "compression_ratio": 1.6167,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.oo-service",
+      "datastream": "logs-standard.syn.lz4.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 8467212,
+      "total_bytes": 8467212,
+      "compression_ratio": 0.8075,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.po-firewall",
+      "datastream": "logs-standard.syn.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 3141810,
+      "total_bytes": 3141810,
+      "compression_ratio": 0.2996,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.po-metric",
+      "datastream": "logs-standard.syn.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 8801092,
+      "total_bytes": 8801092,
+      "compression_ratio": 0.8393,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.lz4.po-service",
+      "datastream": "logs-standard.syn.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 4698257,
+      "total_bytes": 4698257,
+      "compression_ratio": 0.4481,
+      "backing_indices": [
+        ".ds-logs-standard.syn.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.oap-firewall",
+      "datastream": "logs-standard.syn.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8323045,
+      "total_bytes": 8323045,
+      "compression_ratio": 0.7937,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.oap-metric",
+      "datastream": "logs-standard.syn.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 21638218,
+      "total_bytes": 21638218,
+      "compression_ratio": 2.0636,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.oap-service",
+      "datastream": "logs-standard.syn.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12531014,
+      "total_bytes": 12531014,
+      "compression_ratio": 1.195,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.oo-firewall",
+      "datastream": "logs-standard.syn.zstd.oo-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 5491357,
+      "total_bytes": 5491357,
+      "compression_ratio": 0.5237,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.oo-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.oo-metric",
+      "datastream": "logs-standard.syn.zstd.oo-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 16259999,
+      "total_bytes": 16259999,
+      "compression_ratio": 1.5507,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.oo-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.oo-service",
+      "datastream": "logs-standard.syn.zstd.oo-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oo",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 8356064,
+      "total_bytes": 8356064,
+      "compression_ratio": 0.7969,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.oo-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.po-firewall",
+      "datastream": "logs-standard.syn.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 3080838,
+      "total_bytes": 3080838,
+      "compression_ratio": 0.2938,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.po-metric",
+      "datastream": "logs-standard.syn.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204801,
+      "raw_bytes": 10485797,
+      "primary_bytes": 8108504,
+      "total_bytes": 8108504,
+      "compression_ratio": 0.7733,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-standard.syn.zstd.po-service",
+      "datastream": "logs-standard.syn.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "standard",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 4587109,
+      "total_bytes": 4587109,
+      "compression_ratio": 0.4375,
+      "backing_indices": [
+        ".ds-logs-standard.syn.zstd.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.lz4.oap-firewall",
+      "datastream": "logs-tsds_def.str.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 15690737,
+      "total_bytes": 15690737,
+      "compression_ratio": 1.4963,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.lz4.oap-metric",
+      "datastream": "logs-tsds_def.str.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 37066857,
+      "total_bytes": 37066857,
+      "compression_ratio": 3.535,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.lz4.oap-service",
+      "datastream": "logs-tsds_def.str.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 20567693,
+      "total_bytes": 20567693,
+      "compression_ratio": 1.9615,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.lz4.po-firewall",
+      "datastream": "logs-tsds_def.str.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 6498033,
+      "total_bytes": 6498033,
+      "compression_ratio": 0.6197,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.lz4.po-metric",
+      "datastream": "logs-tsds_def.str.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 17367177,
+      "total_bytes": 17367177,
+      "compression_ratio": 1.6563,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.lz4.po-service",
+      "datastream": "logs-tsds_def.str.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 8872946,
+      "total_bytes": 8872946,
+      "compression_ratio": 0.8462,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.zstd.oap-firewall",
+      "datastream": "logs-tsds_def.str.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 11530252,
+      "total_bytes": 11530252,
+      "compression_ratio": 1.0996,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.zstd.oap-metric",
+      "datastream": "logs-tsds_def.str.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 29388918,
+      "total_bytes": 29388918,
+      "compression_ratio": 2.8027,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.zstd.oap-service",
+      "datastream": "logs-tsds_def.str.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 15973513,
+      "total_bytes": 15973513,
+      "compression_ratio": 1.5233,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.zstd.po-firewall",
+      "datastream": "logs-tsds_def.str.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 4598858,
+      "total_bytes": 4598858,
+      "compression_ratio": 0.4386,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.zstd.po-metric",
+      "datastream": "logs-tsds_def.str.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 12847829,
+      "total_bytes": 12847829,
+      "compression_ratio": 1.2253,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.str.zstd.po-service",
+      "datastream": "logs-tsds_def.str.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 6379346,
+      "total_bytes": 6379346,
+      "compression_ratio": 0.6084,
+      "backing_indices": [
+        ".ds-logs-tsds_def.str.zstd.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.lz4.oap-firewall",
+      "datastream": "logs-tsds_def.syn.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 7765450,
+      "total_bytes": 7765450,
+      "compression_ratio": 0.7405,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.lz4.oap-metric",
+      "datastream": "logs-tsds_def.syn.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 21394164,
+      "total_bytes": 21394164,
+      "compression_ratio": 2.0403,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.lz4.oap-service",
+      "datastream": "logs-tsds_def.syn.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 11574855,
+      "total_bytes": 11574855,
+      "compression_ratio": 1.1039,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.lz4.po-firewall",
+      "datastream": "logs-tsds_def.syn.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 2496995,
+      "total_bytes": 2496995,
+      "compression_ratio": 0.2381,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.lz4.po-metric",
+      "datastream": "logs-tsds_def.syn.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 7911702,
+      "total_bytes": 7911702,
+      "compression_ratio": 0.7545,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.lz4.po-service",
+      "datastream": "logs-tsds_def.syn.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 3635152,
+      "total_bytes": 3635152,
+      "compression_ratio": 0.3467,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.zstd.oap-firewall",
+      "datastream": "logs-tsds_def.syn.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 7765324,
+      "total_bytes": 7765324,
+      "compression_ratio": 0.7405,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.zstd.oap-metric",
+      "datastream": "logs-tsds_def.syn.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 21392374,
+      "total_bytes": 21392374,
+      "compression_ratio": 2.0401,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.zstd.oap-service",
+      "datastream": "logs-tsds_def.syn.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 11574601,
+      "total_bytes": 11574601,
+      "compression_ratio": 1.1038,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.zstd.po-firewall",
+      "datastream": "logs-tsds_def.syn.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 2496869,
+      "total_bytes": 2496869,
+      "compression_ratio": 0.2381,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.zstd.po-metric",
+      "datastream": "logs-tsds_def.syn.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 7909912,
+      "total_bytes": 7909912,
+      "compression_ratio": 0.7543,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_def.syn.zstd.po-service",
+      "datastream": "logs-tsds_def.syn.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_def",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 3634898,
+      "total_bytes": 3634898,
+      "compression_ratio": 0.3466,
+      "backing_indices": [
+        ".ds-logs-tsds_def.syn.zstd.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.lz4.oap-firewall",
+      "datastream": "logs-tsds_iof.str.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 15907533,
+      "total_bytes": 15907533,
+      "compression_ratio": 1.517,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.lz4.oap-metric",
+      "datastream": "logs-tsds_iof.str.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 38437363,
+      "total_bytes": 38437363,
+      "compression_ratio": 3.6657,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.lz4.oap-service",
+      "datastream": "logs-tsds_iof.str.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 21483075,
+      "total_bytes": 21483075,
+      "compression_ratio": 2.0488,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.lz4.po-firewall",
+      "datastream": "logs-tsds_iof.str.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 6749003,
+      "total_bytes": 6749003,
+      "compression_ratio": 0.6436,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.lz4.po-metric",
+      "datastream": "logs-tsds_iof.str.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 18766487,
+      "total_bytes": 18766487,
+      "compression_ratio": 1.7897,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.lz4.po-service",
+      "datastream": "logs-tsds_iof.str.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 9782674,
+      "total_bytes": 9782674,
+      "compression_ratio": 0.9329,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.zstd.oap-firewall",
+      "datastream": "logs-tsds_iof.str.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 11810874,
+      "total_bytes": 11810874,
+      "compression_ratio": 1.1263,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.zstd.oap-metric",
+      "datastream": "logs-tsds_iof.str.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 30759268,
+      "total_bytes": 30759268,
+      "compression_ratio": 2.9334,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.zstd.oap-service",
+      "datastream": "logs-tsds_iof.str.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 16933495,
+      "total_bytes": 16933495,
+      "compression_ratio": 1.6149,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.zstd.po-firewall",
+      "datastream": "logs-tsds_iof.str.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 4861194,
+      "total_bytes": 4861194,
+      "compression_ratio": 0.4636,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.zstd.po-metric",
+      "datastream": "logs-tsds_iof.str.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 14223707,
+      "total_bytes": 14223707,
+      "compression_ratio": 1.3565,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.str.zstd.po-service",
+      "datastream": "logs-tsds_iof.str.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "str",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 7335054,
+      "total_bytes": 7335054,
+      "compression_ratio": 0.6995,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.str.zstd.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.lz4.oap-firewall",
+      "datastream": "logs-tsds_iof.syn.lz4.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 8020070,
+      "total_bytes": 8020070,
+      "compression_ratio": 0.7648,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.lz4.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.lz4.oap-metric",
+      "datastream": "logs-tsds_iof.syn.lz4.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 23169680,
+      "total_bytes": 23169680,
+      "compression_ratio": 2.2096,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.lz4.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.lz4.oap-service",
+      "datastream": "logs-tsds_iof.syn.lz4.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12505123,
+      "total_bytes": 12505123,
+      "compression_ratio": 1.1926,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.lz4.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.lz4.po-firewall",
+      "datastream": "logs-tsds_iof.syn.lz4.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 2752511,
+      "total_bytes": 2752511,
+      "compression_ratio": 0.2625,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.lz4.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.lz4.po-metric",
+      "datastream": "logs-tsds_iof.syn.lz4.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 9687195,
+      "total_bytes": 9687195,
+      "compression_ratio": 0.9238,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.lz4.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.lz4.po-service",
+      "datastream": "logs-tsds_iof.syn.lz4.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "lz4",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 4569580,
+      "total_bytes": 4569580,
+      "compression_ratio": 0.4358,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.lz4.po-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.zstd.oap-firewall",
+      "datastream": "logs-tsds_iof.syn.zstd.oap-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 7955706,
+      "total_bytes": 7955706,
+      "compression_ratio": 0.7587,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.zstd.oap-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.zstd.oap-metric",
+      "datastream": "logs-tsds_iof.syn.zstd.oap-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 22371940,
+      "total_bytes": 22371940,
+      "compression_ratio": 2.1335,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.zstd.oap-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.zstd.oap-service",
+      "datastream": "logs-tsds_iof.syn.zstd.oap-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "oap",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 12407927,
+      "total_bytes": 12407927,
+      "compression_ratio": 1.1833,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.zstd.oap-service-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.zstd.po-firewall",
+      "datastream": "logs-tsds_iof.syn.zstd.po-firewall",
+      "source_type": "firewall",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 17944,
+      "raw_bytes": 10486256,
+      "primary_bytes": 2687379,
+      "total_bytes": 2687379,
+      "compression_ratio": 0.2563,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.zstd.po-firewall-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.zstd.po-metric",
+      "datastream": "logs-tsds_iof.syn.zstd.po-metric",
+      "source_type": "metric",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 204799,
+      "raw_bytes": 10485797,
+      "primary_bytes": 8889007,
+      "total_bytes": 8889007,
+      "compression_ratio": 0.8477,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.zstd.po-metric-2026.05.29-000001"
+      ]
+    },
+    {
+      "label": "logs-tsds_iof.syn.zstd.po-service",
+      "datastream": "logs-tsds_iof.syn.zstd.po-service",
+      "source_type": "service",
+      "role": "case",
+      "index_mode": "tsds_iof",
+      "_source": "syn",
+      "codec": "zstd",
+      "parse_type": "po",
+      "docs": 32690,
+      "raw_bytes": 10485886,
+      "primary_bytes": 4468160,
+      "total_bytes": 4468160,
+      "compression_ratio": 0.4261,
+      "backing_indices": [
+        ".ds-logs-tsds_iof.syn.zstd.po-service-2026.05.29-000001"
+      ]
+    }
+  ]
+}
